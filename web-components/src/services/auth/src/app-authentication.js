@@ -22,7 +22,7 @@ export default class AppAuthenticationComponent extends HTMLElement {
     this.shadowRoot.appendChild(template)
   }
 
-  // http://localhost:8080/#?token=EXAMPLE_SESSION
+  // http://localhost:8080/#admin?token=EXAMPLE_SESSION
   // EXAMPLE_SESSION
   connectedCallback() {
     registerTriggers(this, (event) => console.log(event))
