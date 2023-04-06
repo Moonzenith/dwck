@@ -10,8 +10,7 @@
     "build:dev": "webpack --mode=development",
     "build:prod": "webpack --mode=production --node-env=production",
     "watch": "webpack --watch",
-    "serve": "webpack serve",
-    "deploy:wc": "aws s3 cp ./ s3://example-bucket --recursive; aws cloudfront create-invalidation --distribution-id EXAMPLE_DISTRIBUTION_ID --paths '/*'"
+    "serve": "webpack serve"
   },
   "author": "Diego Torres",
   "license": "ISC",
