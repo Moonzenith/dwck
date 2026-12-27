@@ -1,24 +1,52 @@
 *.ts
 !*.d.ts
 
-# CDK asset staging directory
-.cdk.staging
-cdk.out
-
-node_modules
-
-# Publication metadata and library entry points still need the roadmap work.
-# These exclusions protect local data regardless of that eventual file list.
+# Keep credentials, private notes and local files out of packages. npm does not
+# read .gitignore when this file exists.
 **/node_modules/
 .env
 .env.*
 !.env.example
 !.env.*.example
+.envrc
+.aws/
+.netrc
+.npmrc
 *.pem
 *.key
-*.log
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa*
+id_dsa*
+id_ecdsa*
+id_ed25519*
+credentials.json
+service-account*.json
+*.sql
+*.sql.gz
+*.dump
+*.sqlite
+*.sqlite3
+*.db
+*.har
+*.bak
 *.bkp
-.DS_Store
+*.bundle
+*.zip
+*.tar
+*.tar.gz
+*.tgz
 .local-review/
-libwidevinecdm.so*
-amazon-ember-cufonfonts.zip
+*.local.md
+.claude/
+.codex/
+.cursor/
+.obsidian/
+.unotes/
+.idea/
+.vscode/
+*.log
+*.tmp
+.DS_Store

@@ -1,8 +1,6 @@
 // import { html, registerTriggers, updateVars } from '../../global/web-tools'
 
 
-// // [ ] Alejo, meta copilit aca
-
 // const emojiList = [
 //   '🍏', '🍎', '🍐', '🍊', '🍋', '🍌', '🍉', '🍇', '🍓', '🫐', '🍈', '🍒',
 //   '🍑', '🥭', '🍍', '🥥', '🥝', '🍅', '🍆', '🥑', '🥦', '🌭', '🍔', '🍟',

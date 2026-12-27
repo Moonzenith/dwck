@@ -22,8 +22,8 @@ export default class AppAuthenticationComponent extends HTMLElement {
     this.shadowRoot.appendChild(template)
   }
 
-  // http://localhost:8080/#admin?token=EXAMPLE_SESSION
-  // EXAMPLE_SESSION
+  // Example: http://localhost:8080/#admin?token=<base64 session>, where the
+  // session is JSON such as {"alias":"demo","room":"room-1","event":"event-1"}
   connectedCallback() {
     registerTriggers(this, (event) => console.log(event))
 

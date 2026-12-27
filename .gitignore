@@ -1,44 +1,88 @@
+# Dependencies
+node_modules/
 
-!./*/webpack.config.js
-!jest.config.js
-*.d.ts
-node_modules/*
-**/node_modules/*
+# Generated output
+**/dist/
+coverage/
+/bin/**/*.js
+/bin/**/*.d.ts
+/lib/**/*.js
+/lib/**/*.d.ts
+/test/**/*.js
+/test/**/*.d.ts
+/web-components/assets/lib/*.js
+.cdk.staging/
+cdk.out/
+*.tgz
 
-# CDK asset staging directory
-.cdk.staging
-cdk.out
+# Outputs of the legacy deployment
+/pipeline.json
+/web-cdn.json
+/dt-cdk-lib.json
 
-web-components/tube-layout/assets/*
-
-# Local configuration and credentials (commit only synthetic examples).
+# Environment files and credentials (commit only synthetic examples)
 .env
 .env.*
 !.env.example
 !.env.*.example
+.envrc
+.direnv/
+.aws/
+.netrc
+.npmrc
 *.pem
 *.key
-id_rsa
-id_ed25519
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa*
+id_dsa*
+id_ecdsa*
+id_ed25519*
+credentials.json
+service-account*.json
 
-# Generated files and local editor/runtime state.
-*.log
-.DS_Store
+# Database dumps, captures and backups
+*.sql
+*.sql.gz
+*.dump
+*.sqlite
+*.sqlite3
+*.db
+*.har
+*.bak
 *.bkp
-**/dist/
-coverage/
+*.bundle
+
+# Archives and native binaries
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.so
+*.so.*
+
+# Private notes, recovery files and personal tool settings
 .local-review/
-**/.obsidian/workspace.json
-**/.unotes/unotes_meta.json
-/bin/**/*.js
-/lib/**/*.js
-/test/**/*.js
-/web-components/assets/lib/*.js
+*.local.md
+.claude/
+.codex/
+.cursor/
+.obsidian/
+.unotes/
+.idea/
+.vscode/*
+!.vscode/settings.json
+*.code-workspace
 
-# Legacy deployment output; regenerate only in a separately configured AWS account.
-/web-cdn.json
-/dt-cdk-lib.json
-
-# Unrelated proprietary binaries and font archives.
-libwidevinecdm.so*
-amazon-ember-cufonfonts.zip
+# Temporary files
+*.log
+*.tmp
+*.temp
+*.orig
+*.rej
+*.swp
+*~
+.DS_Store
+Thumbs.db

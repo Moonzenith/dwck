@@ -27,8 +27,6 @@ export default class DeviceAccelerationComponent extends HTMLElement {
       return
     }
 
-    // ya le marco al whatsaap
-
     const acl = new Accelerometer({ frequency: 60 });
     acl.addEventListener("reading", () => {
       clearInterval(interval)

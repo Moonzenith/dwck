@@ -1,4 +1,4 @@
-node_modules
+node_modules/
 
-# Ignore all folders starting with test-
+# Projects generated while testing the CLI
 test-*/
