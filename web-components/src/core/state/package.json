@@ -1,0 +1,11 @@
+{
+  "private": true,
+  "description": "Local ES module boundary for the dWCk state core. Not published.",
+  "type": "module",
+  "scripts": {
+    "check": "tsc -p tsconfig.json",
+    "test": "node --test \"test/*.test.js\"",
+    "test:browser": "node --test test/browser/smoke.test.js",
+    "measure": "node test/measure-costs.js"
+  }
+}
